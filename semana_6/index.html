@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SportyStyle</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>SportyStyle</h1>
+    <p>Tu tienda deportiva favorita</p>
+
+    <button id="loginBtn" onclick="login()">Iniciar sesión</button>
+    <button id="logoutBtn" onclick="logout()" style="display:none;">Cerrar sesión</button>
+
+    <div id="usuario"></div>
+
+    <h2>Productos</h2>
+
+    <div class="productos">
+
+        <div class="producto">
+            <img src="img/camiseta.png">
+            <h3>Camiseta Deportiva</h3>
+            <h4>Edicion limitada, polera deportiva </h4>
+            <p>$10000</p>
+            <button onclick="agregarCarrito('Camiseta Deportiva', 10000)">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src="img/camiseta_azul.png">
+            <h3>Camiseta Azul</h3>
+            <h4>Material suabe ideal para deportes</h4>
+            <p>$12000</p>
+            <button onclick="agregarCarrito('Camiseta Azul', 12000)">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src="img/camiseta_gris.png">
+            <h3>Camiseta Gris</h3>
+            <h4>Material ajustable, ideal para deportes de alta intencidad</h4>
+            <p>$13000</p>
+            <button onclick="agregarCarrito('Camiseta Gris', 13000)">Agregar</button>
+        </div>
+
+    </div>
+
+    <h2>Pantalones</h2>
+
+    <div class="productos">
+
+        <div class="producto">
+            <img src="img/pantalonetas.png">
+            <h3>Pantaloneta</h3>
+            <h4>Edicion limitada, pantalon deportivo</h4>
+            <p>$15000</p>
+            <button onclick="agregarCarrito('Pantaloneta', 15000)">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src="img/pantalonetas_azules.png">
+            <h3>Pantaloneta Azul</h3>
+            <h4>Pantloneta deportiva, con malla interna</h4>
+            <p>$16000</p>
+            <button onclick="agregarCarrito('Pantaloneta Azul', 16000)">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src="img/pantalonetas_gris.png">
+            <h3>Pantaloneta Gris</h3>
+            <h4>Material resistente y flexible</h4>
+            <p>$17000</p>
+            <button onclick="agregarCarrito('Pantaloneta Gris', 17000)">Agregar</button>
+        </div>
+
+    </div>
+
+    <h2>Accesorios</h2>
+
+    <div class="productos">
+
+        <div class="producto">
+            <img src="img/pelota.png">
+            <h3>Pelota</h3>
+            <h4>Edicion limitada, peola de fútbol</h4>
+            <p>$8000</p>
+            <button onclick="agregarCarrito('Pelota', 8000)">Agregar</button>
+        </div>
+
+        <div class="producto">
+            <img src="img/pelota_baskett.png">
+            <h3>Pelota Basketball</h3>
+            <h4>Pelota de baloncesto</h4>
+            <p>$9000</p>
+            <button onclick="agregarCarrito('Pelota Basketball', 9000)">Agregar</button>
+        </div>
+
+    </div>
+
+    <h2>Carrito</h2>
+    <div id="carrito"></div>
+
+    <h2>Datos de compra</h2>
+
+    <form onsubmit="finalizarCompra(event)">
+        <input type="text" id="nombre" placeholder="Nombre completo" required><br><br>
+        <input type="text" id="direccion" placeholder="Dirección" required><br><br>
+        <input type="email" id="correo" placeholder="Correo electrónico" required><br><br>
+        <input type="text" id="telefono" placeholder="Teléfono" required><br><br>
+        <button type="submit">Finalizar compra</button>
+    </form>
+
+    <div id="mensaje"></div>
+
+    <!-- Auth0 -->
+    <script src="https://cdn.auth0.com/js/auth0-spa-js/2.0/auth0-spa-js.production.js"></script>
+
+    <!-- JS -->
+    <script src="app.js"></script>
+
+</body>
+</html>
